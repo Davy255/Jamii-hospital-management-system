@@ -1,0 +1,183 @@
+<svg width="1800" height="1100" viewBox="0 0 1800 1100" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Jamii Hospital System Architecture 3D Diagram</title>
+  <desc id="desc">3D layered software architecture diagram showing clients, modules, and database relationships for Jamii Hospital Management System.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fcfff8"/>
+      <stop offset="100%" stop-color="#e3efe2"/>
+    </linearGradient>
+    <linearGradient id="frontGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef7ec"/>
+    </linearGradient>
+    <linearGradient id="topGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d5ebd4"/>
+    </linearGradient>
+    <linearGradient id="sideGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b4d2b0"/>
+      <stop offset="100%" stop-color="#81a47d"/>
+    </linearGradient>
+    <filter id="shadow2" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="20" stdDeviation="16" flood-color="#5d7761" flood-opacity="0.2"/>
+    </filter>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#47624a"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Tahoma, sans-serif; fill: #223827; }
+      .title { font-size: 34px; font-weight: 700; }
+      .subtitle { font-size: 16px; fill: #506756; }
+      .layer-title { font-size: 30px; font-weight: 700; fill: #27452d; }
+      .module-title { font-size: 20px; font-weight: 700; }
+      .module-text { font-size: 15px; fill: #35523a; }
+      .line { stroke: #47624a; stroke-width: 4; fill: none; marker-end: url(#arrow2); }
+      .soft-line { stroke: #7b9780; stroke-width: 3; fill: none; stroke-dasharray: 10 8; marker-end: url(#arrow2); }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1800" height="1100" fill="url(#bg2)"/>
+  <rect x="34" y="28" width="1732" height="1044" rx="18" fill="none" stroke="#8aa087" stroke-width="3"/>
+  <circle cx="180" cy="120" r="100" fill="#ffffff" opacity="0.55"/>
+  <circle cx="1570" cy="180" r="140" fill="#ffffff" opacity="0.38"/>
+  <circle cx="1450" cy="960" r="210" fill="#ffffff" opacity="0.26"/>
+  <text x="900" y="90" text-anchor="middle" class="title">Jamii Hospital Software Architecture</text>
+  <text x="900" y="122" text-anchor="middle" class="subtitle">Module relationships and layered design</text>
+
+  <g filter="url(#shadow2)">
+    <polygon points="80,160 1710,160 1755,120 125,120" fill="url(#topGreen)" stroke="#7da07d"/>
+    <polygon points="1710,160 1755,120 1755,320 1710,360" fill="url(#sideGreen)" stroke="#7da07d"/>
+    <rect x="80" y="160" width="1630" height="200" fill="url(#frontGreen)" stroke="#7da07d"/>
+    <text x="110" y="205" class="layer-title">Client Layer</text>
+
+    <rect x="120" y="230" width="220" height="90" rx="12" fill="#f8fffa" stroke="#7da07d"/>
+    <text x="145" y="270" class="module-title">Admin Dashboard</text>
+    <text x="145" y="296" class="module-text">Administration</text>
+
+    <rect x="380" y="230" width="230" height="90" rx="12" fill="#f8fffa" stroke="#7da07d"/>
+    <text x="405" y="270" class="module-title">Reception</text>
+    <text x="405" y="296" class="module-text">Registration and intake</text>
+
+    <rect x="650" y="230" width="210" height="90" rx="12" fill="#f8fffa" stroke="#7da07d"/>
+    <text x="675" y="270" class="module-title">Doctor Workspace</text>
+    <text x="675" y="296" class="module-text">Consultation and care</text>
+
+    <rect x="900" y="230" width="180" height="90" rx="12" fill="#f8fffa" stroke="#7da07d"/>
+    <text x="935" y="270" class="module-title">Lab Workspace</text>
+    <text x="935" y="296" class="module-text">Testing</text>
+
+    <rect x="1120" y="230" width="210" height="90" rx="12" fill="#f8fffa" stroke="#7da07d"/>
+    <text x="1146" y="270" class="module-title">Pharmacy Workspace</text>
+    <text x="1146" y="296" class="module-text">Dispensing</text>
+
+    <rect x="1370" y="230" width="250" height="90" rx="12" fill="#f8fffa" stroke="#7da07d"/>
+    <text x="1400" y="270" class="module-title">Billing Workspace</text>
+    <text x="1400" y="296" class="module-text">Payments and accounts</text>
+  </g>
+
+  <g filter="url(#shadow2)">
+    <polygon points="110,430 1680,430 1725,390 155,390" fill="url(#topGreen)" stroke="#7da07d"/>
+    <polygon points="1680,430 1725,390 1725,760 1680,800" fill="url(#sideGreen)" stroke="#7da07d"/>
+    <rect x="110" y="430" width="1570" height="370" fill="url(#frontGreen)" stroke="#7da07d"/>
+    <text x="140" y="475" class="layer-title">Application Layer</text>
+
+    <rect x="145" y="520" width="220" height="92" rx="12" fill="#fafffb" stroke="#7da07d"/>
+    <text x="173" y="558" class="module-title">Authentication</text>
+    <text x="173" y="585" class="module-text">Login, authorization</text>
+
+    <rect x="405" y="520" width="220" height="92" rx="12" fill="#fafffb" stroke="#7da07d"/>
+    <text x="434" y="558" class="module-title">Staff Management</text>
+    <text x="434" y="585" class="module-text">Roles and staff records</text>
+
+    <rect x="665" y="520" width="230" height="92" rx="12" fill="#fafffb" stroke="#7da07d"/>
+    <text x="692" y="558" class="module-title">Patient Management</text>
+    <text x="692" y="585" class="module-text">Registration and profiles</text>
+
+    <rect x="935" y="520" width="220" height="92" rx="12" fill="#fafffb" stroke="#7da07d"/>
+    <text x="960" y="558" class="module-title">Booking Module</text>
+    <text x="960" y="585" class="module-text">Scheduling sessions</text>
+
+    <rect x="1195" y="520" width="190" height="92" rx="12" fill="#fafffb" stroke="#7da07d"/>
+    <text x="1244" y="558" class="module-title">Lab Module</text>
+    <text x="1244" y="585" class="module-text">Reports</text>
+
+    <rect x="1425" y="520" width="210" height="92" rx="12" fill="#fafffb" stroke="#7da07d"/>
+    <text x="1452" y="558" class="module-title">Billing Module</text>
+    <text x="1452" y="585" class="module-text">Payments</text>
+
+    <rect x="285" y="660" width="220" height="92" rx="12" fill="#fafffb" stroke="#7da07d"/>
+    <text x="312" y="698" class="module-title">Inventory Module</text>
+    <text x="312" y="725" class="module-text">Drug stock control</text>
+
+    <rect x="660" y="660" width="220" height="92" rx="12" fill="#fafffb" stroke="#7da07d"/>
+    <text x="710" y="698" class="module-title">Pharmacy Module</text>
+    <text x="710" y="725" class="module-text">Prescriptions</text>
+
+    <rect x="1035" y="660" width="260" height="92" rx="12" fill="#fafffb" stroke="#7da07d"/>
+    <text x="1062" y="698" class="module-title">Reporting and Records</text>
+    <text x="1062" y="725" class="module-text">Cross-module analytics</text>
+
+    <rect x="1400" y="660" width="240" height="92" rx="12" fill="#fafffb" stroke="#7da07d"/>
+    <text x="1432" y="698" class="module-title">Insurance SHA Module</text>
+    <text x="1432" y="725" class="module-text">Claims management</text>
+  </g>
+
+  <g filter="url(#shadow2)">
+    <polygon points="180,860 1600,860 1645,820 225,820" fill="url(#topGreen)" stroke="#7da07d"/>
+    <polygon points="1600,860 1645,820 1645,1010 1600,1050" fill="url(#sideGreen)" stroke="#7da07d"/>
+    <rect x="180" y="860" width="1420" height="190" fill="url(#frontGreen)" stroke="#7da07d"/>
+    <text x="210" y="905" class="layer-title">Data Layer</text>
+
+    <rect x="225" y="940" width="145" height="65" rx="10" fill="#f9fffa" stroke="#7da07d"/>
+    <text x="268" y="978" class="module-title">Users</text>
+
+    <rect x="405" y="940" width="145" height="65" rx="10" fill="#f9fffa" stroke="#7da07d"/>
+    <text x="450" y="978" class="module-title">Staff</text>
+
+    <rect x="585" y="940" width="160" height="65" rx="10" fill="#f9fffa" stroke="#7da07d"/>
+    <text x="620" y="978" class="module-title">Patients</text>
+
+    <rect x="780" y="940" width="165" height="65" rx="10" fill="#f9fffa" stroke="#7da07d"/>
+    <text x="815" y="978" class="module-title">Bookings</text>
+
+    <rect x="980" y="940" width="175" height="65" rx="10" fill="#f9fffa" stroke="#7da07d"/>
+    <text x="1018" y="978" class="module-title">Lab Reports</text>
+
+    <rect x="1190" y="940" width="180" height="65" rx="10" fill="#f9fffa" stroke="#7da07d"/>
+    <text x="1218" y="978" class="module-title">Billing Payments</text>
+
+    <rect x="1405" y="940" width="160" height="65" rx="10" fill="#f9fffa" stroke="#7da07d"/>
+    <text x="1436" y="978" class="module-title">Pharmacy</text>
+
+    <rect x="1405" y="870" width="160" height="60" rx="10" fill="#f9fffa" stroke="#7da07d"/>
+    <text x="1428" y="905" class="module-title">SHA Claims</text>
+  </g>
+
+  <path d="M 230 320 C 230 400, 240 445, 255 520" class="line"/>
+  <path d="M 480 320 C 500 400, 500 445, 515 520" class="line"/>
+  <path d="M 755 320 C 770 400, 780 445, 780 520" class="line"/>
+  <path d="M 990 320 C 1005 400, 1045 445, 1045 520" class="line"/>
+  <path d="M 1225 320 C 1235 420, 1288 450, 1290 520" class="line"/>
+  <path d="M 1495 320 C 1505 400, 1530 445, 1530 520" class="line"/>
+
+  <path d="M 365 566 C 390 566, 395 566, 405 566" class="soft-line"/>
+  <path d="M 625 566 C 645 566, 650 566, 665 566" class="soft-line"/>
+  <path d="M 895 566 C 910 566, 918 566, 935 566" class="soft-line"/>
+  <path d="M 1385 566 C 1400 566, 1408 566, 1425 566" class="soft-line"/>
+  <path d="M 780 612 C 780 640, 780 650, 770 660" class="soft-line"/>
+  <path d="M 1290 612 C 1290 650, 1230 680, 880 705" class="soft-line"/>
+  <path d="M 1530 612 C 1530 680, 1300 700, 880 708" class="soft-line"/>
+  <path d="M 1530 612 C 1530 640, 1500 650, 1460 700" class="soft-line"/>
+  <path d="M 770 752 C 770 840, 665 880, 665 940" class="line"/>
+  <path d="M 1045 612 C 1045 780, 1068 860, 1068 940" class="line"/>
+  <path d="M 255 612 C 255 820, 295 880, 295 940" class="line"/>
+  <path d="M 515 612 C 515 830, 478 880, 478 940" class="line"/>
+  <path d="M 780 612 C 780 820, 865 880, 862 940" class="line"/>
+  <path d="M 1045 612 C 1045 830, 1065 880, 1068 940" class="line"/>
+  <path d="M 1530 612 C 1530 830, 1280 880, 1280 940" class="line"/>
+  <path d="M 770 752 C 770 860, 1485 860, 1485 940" class="line"/>
+  <path d="M 1520 752 C 1520 820, 1485 845, 1485 870" class="line"/>
+  <path d="M 1280 972 C 1325 940, 1370 915, 1405 900" class="line"/>
+
+  <text x="180" y="1080" class="subtitle">Solid arrows show primary usage paths across layers. Dashed arrows show collaboration between application modules.</text>
+</svg>

@@ -1,0 +1,206 @@
+<svg width="1800" height="1200" viewBox="0 0 1800 1200" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Jamii Hospital Database Schema 3D Diagram</title>
+  <desc id="desc">3D style entity relationship overview for the Jamii Hospital Management System database schema.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6fbff"/>
+      <stop offset="100%" stop-color="#ddeef5"/>
+    </linearGradient>
+    <linearGradient id="panelFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#edf6fb"/>
+    </linearGradient>
+    <linearGradient id="panelTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d9edf7"/>
+    </linearGradient>
+    <linearGradient id="panelSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b7d7e6"/>
+      <stop offset="100%" stop-color="#88b1c3"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#5b7b8a" flood-opacity="0.22"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3a6b80"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Tahoma, sans-serif; fill: #123847; }
+      .title { font-size: 34px; font-weight: 700; letter-spacing: 0.5px; }
+      .subtitle { font-size: 16px; fill: #466676; }
+      .box-title { font-size: 22px; font-weight: 700; }
+      .box-text { font-size: 15px; fill: #214f62; }
+      .link { stroke: #3a6b80; stroke-width: 4; fill: none; marker-end: url(#arrow); }
+      .link-label { font-size: 15px; font-weight: 600; fill: #305565; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1800" height="1200" fill="url(#bg)"/>
+  <rect x="34" y="28" width="1732" height="1144" rx="18" fill="none" stroke="#7d9cab" stroke-width="3"/>
+  <circle cx="220" cy="150" r="120" fill="#ffffff" opacity="0.55"/>
+  <circle cx="1590" cy="130" r="150" fill="#ffffff" opacity="0.45"/>
+  <circle cx="1520" cy="980" r="190" fill="#ffffff" opacity="0.32"/>
+  <text x="900" y="90" text-anchor="middle" class="title">Jamii Hospital Database Schema</text>
+  <text x="900" y="122" text-anchor="middle" class="subtitle">MySQL relational model</text>
+
+  <g filter="url(#shadow)">
+    <polygon points="80,190 380,190 412,160 112,160" fill="url(#panelTop)" stroke="#6e97aa"/>
+    <polygon points="380,190 412,160 412,460 380,490" fill="url(#panelSide)" stroke="#6e97aa"/>
+    <rect x="80" y="190" width="300" height="300" fill="url(#panelFront)" stroke="#6e97aa"/>
+    <text x="106" y="230" class="box-title">STAFF</text>
+    <text x="106" y="265" class="box-text">PK  staff_id</text>
+    <text x="106" y="292" class="box-text">first_name</text>
+    <text x="106" y="319" class="box-text">last_name</text>
+    <text x="106" y="346" class="box-text">age</text>
+    <text x="106" y="373" class="box-text">gender</text>
+    <text x="106" y="400" class="box-text">role</text>
+    <text x="106" y="427" class="box-text">email</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <polygon points="500,170 820,170 852,140 532,140" fill="url(#panelTop)" stroke="#6e97aa"/>
+    <polygon points="820,170 852,140 852,430 820,460" fill="url(#panelSide)" stroke="#6e97aa"/>
+    <rect x="500" y="170" width="320" height="290" fill="url(#panelFront)" stroke="#6e97aa"/>
+    <text x="526" y="210" class="box-title">USERS</text>
+    <text x="526" y="245" class="box-text">PK  user_id</text>
+    <text x="526" y="272" class="box-text">FK  staff_id</text>
+    <text x="526" y="299" class="box-text">department</text>
+    <text x="526" y="326" class="box-text">full_name</text>
+    <text x="526" y="353" class="box-text">phone_number</text>
+    <text x="526" y="380" class="box-text">email</text>
+    <text x="526" y="407" class="box-text">password_hash</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <polygon points="930,200 1270,200 1302,170 962,170" fill="url(#panelTop)" stroke="#6e97aa"/>
+    <polygon points="1270,200 1302,170 1302,500 1270,530" fill="url(#panelSide)" stroke="#6e97aa"/>
+    <rect x="930" y="200" width="340" height="330" fill="url(#panelFront)" stroke="#6e97aa"/>
+    <text x="956" y="240" class="box-title">PATIENTS</text>
+    <text x="956" y="275" class="box-text">PK  patient_id</text>
+    <text x="956" y="302" class="box-text">FK  user_id</text>
+    <text x="956" y="329" class="box-text">first_name</text>
+    <text x="956" y="356" class="box-text">last_name</text>
+    <text x="956" y="383" class="box-text">age</text>
+    <text x="956" y="410" class="box-text">gender</text>
+    <text x="956" y="437" class="box-text">contact</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <polygon points="1400,220 1700,220 1732,190 1432,190" fill="url(#panelTop)" stroke="#6e97aa"/>
+    <polygon points="1700,220 1732,190 1732,470 1700,500" fill="url(#panelSide)" stroke="#6e97aa"/>
+    <rect x="1400" y="220" width="300" height="280" fill="url(#panelFront)" stroke="#6e97aa"/>
+    <text x="1426" y="260" class="box-title">BOOKINGS</text>
+    <text x="1426" y="295" class="box-text">PK  session_id</text>
+    <text x="1426" y="322" class="box-text">FK  patient_id</text>
+    <text x="1426" y="349" class="box-text">session_date</text>
+    <text x="1426" y="376" class="box-text">session_time</text>
+    <text x="1426" y="403" class="box-text">service</text>
+    <text x="1426" y="430" class="box-text">status</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <polygon points="70,650 430,650 462,620 102,620" fill="url(#panelTop)" stroke="#6e97aa"/>
+    <polygon points="430,650 462,620 462,950 430,980" fill="url(#panelSide)" stroke="#6e97aa"/>
+    <rect x="70" y="650" width="360" height="330" fill="url(#panelFront)" stroke="#6e97aa"/>
+    <text x="96" y="690" class="box-title">LAB_REPORTS</text>
+    <text x="96" y="725" class="box-text">PK  lab_report_id</text>
+    <text x="96" y="752" class="box-text">FK  patient_id</text>
+    <text x="96" y="779" class="box-text">FK  staff_id</text>
+    <text x="96" y="806" class="box-text">report_date</text>
+    <text x="96" y="833" class="box-text">report_detail</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <polygon points="520,690 870,690 902,660 552,660" fill="url(#panelTop)" stroke="#6e97aa"/>
+    <polygon points="870,690 902,660 902,1020 870,1050" fill="url(#panelSide)" stroke="#6e97aa"/>
+    <rect x="520" y="690" width="350" height="360" fill="url(#panelFront)" stroke="#6e97aa"/>
+    <text x="546" y="730" class="box-title">BILLING_PAYMENTS</text>
+    <text x="546" y="765" class="box-text">PK  payment_id</text>
+    <text x="546" y="792" class="box-text">FK  patient_id</text>
+    <text x="546" y="819" class="box-text">amount</text>
+    <text x="546" y="846" class="box-text">status</text>
+    <text x="546" y="873" class="box-text">payment_method</text>
+    <text x="546" y="900" class="box-text">payment_date</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <polygon points="980,670 1360,670 1392,640 1012,640" fill="url(#panelTop)" stroke="#6e97aa"/>
+    <polygon points="1360,670 1392,640 1392,1030 1360,1060" fill="url(#panelSide)" stroke="#6e97aa"/>
+    <rect x="980" y="670" width="380" height="390" fill="url(#panelFront)" stroke="#6e97aa"/>
+    <text x="1006" y="710" class="box-title">DRUG_INVENTORY</text>
+    <text x="1006" y="745" class="box-text">PK  drug_id</text>
+    <text x="1006" y="772" class="box-text">FK  staff_id</text>
+    <text x="1006" y="799" class="box-text">drug_name</text>
+    <text x="1006" y="826" class="box-text">expiry_date</text>
+    <text x="1006" y="853" class="box-text">manufacturer</text>
+    <text x="1006" y="880" class="box-text">supplier</text>
+    <text x="1006" y="907" class="box-text">quantity</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <polygon points="1430,700 1740,700 1772,670 1462,670" fill="url(#panelTop)" stroke="#6e97aa"/>
+    <polygon points="1740,700 1772,670 1772,1040 1740,1070" fill="url(#panelSide)" stroke="#6e97aa"/>
+    <rect x="1430" y="700" width="310" height="370" fill="url(#panelFront)" stroke="#6e97aa"/>
+    <text x="1456" y="740" class="box-title">PHARMACY_PRESCRIPTIONS</text>
+    <text x="1456" y="775" class="box-text">PK  prescription_id</text>
+    <text x="1456" y="802" class="box-text">FK  patient_id</text>
+    <text x="1456" y="829" class="box-text">FK  drug_id</text>
+    <text x="1456" y="856" class="box-text">FK  staff_id</text>
+    <text x="1456" y="883" class="box-text">FK  payment_id</text>
+    <text x="1456" y="910" class="box-text">dose</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <polygon points="1420,560 1740,560 1772,530 1452,530" fill="url(#panelTop)" stroke="#6e97aa"/>
+    <polygon points="1740,560 1772,530 1772,680 1740,710" fill="url(#panelSide)" stroke="#6e97aa"/>
+    <rect x="1420" y="560" width="320" height="150" fill="url(#panelFront)" stroke="#6e97aa"/>
+    <text x="1446" y="598" class="box-title">SHA_CLAIMS</text>
+    <text x="1446" y="625" class="box-text">PK  claim_id</text>
+    <text x="1446" y="648" class="box-text">FK  patient_id</text>
+    <text x="1446" y="671" class="box-text">FK  payment_id</text>
+    <text x="1610" y="625" class="box-text">coverage_type</text>
+    <text x="1610" y="648" class="box-text">amount_claimed</text>
+    <text x="1610" y="671" class="box-text">claim_status</text>
+  </g>
+
+  <path d="M 412 310 C 450 300, 460 285, 500 280" class="link"/>
+  <text x="445" y="265" class="link-label">staff_id</text>
+
+  <path d="M 852 310 C 890 300, 900 315, 930 330" class="link"/>
+  <text x="878" y="286" class="link-label">user_id</text>
+
+  <path d="M 1270 350 C 1320 340, 1340 330, 1400 340" class="link"/>
+  <text x="1328" y="318" class="link-label">patient_id</text>
+
+  <path d="M 1110 530 C 1070 590, 1030 620, 860 760" class="link"/>
+  <text x="986" y="626" class="link-label">patient_id</text>
+
+  <path d="M 1030 530 C 900 610, 700 620, 430 760" class="link"/>
+  <text x="786" y="603" class="link-label">patient_id</text>
+
+  <path d="M 260 490 C 240 560, 220 595, 220 650" class="link"/>
+  <text x="144" y="596" class="link-label">staff_id</text>
+
+  <path d="M 240 980 C 300 1030, 380 1030, 520 950" class="link"/>
+  <text x="320" y="1060" class="link-label">patient billing</text>
+
+  <path d="M 300 980 C 520 1110, 1090 1110, 1430 900" class="link"/>
+  <text x="790" y="1140" class="link-label">patient_id</text>
+
+  <path d="M 870 950 C 980 950, 1180 950, 1430 940" class="link"/>
+  <text x="1128" y="930" class="link-label">payment_id</text>
+
+  <path d="M 1360 860 C 1400 860, 1410 860, 1430 860" class="link"/>
+  <text x="1372" y="838" class="link-label">drug_id</text>
+
+  <path d="M 1220 670 C 1160 590, 920 520, 350 480" class="link"/>
+  <text x="886" y="560" class="link-label">staff manages drugs</text>
+
+  <path d="M 1270 470 C 1330 520, 1370 560, 1420 620" class="link"/>
+  <text x="1346" y="550" class="link-label">patient_id</text>
+
+  <path d="M 870 860 C 1080 840, 1250 760, 1420 660" class="link"/>
+  <text x="1110" y="800" class="link-label">payment_id</text>
+
+  <text x="90" y="1125" class="subtitle">Legend: PK = Primary Key, FK = Foreign Key. All arrows indicate relationship direction from referenced key to dependent table.</text>
+</svg>
